@@ -1,0 +1,8 @@
+int infinita(int n) {
+    return infinita(n + 1);
+}
+
+int main() {
+    imprimir(infinita(0));
+    return 0;
+}

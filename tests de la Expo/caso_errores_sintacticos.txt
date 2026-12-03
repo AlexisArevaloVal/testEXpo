@@ -1,0 +1,7 @@
+int main() {
+    int x = ;
+    int y = 5
+    int z = 2 + ;
+    imprimir(y);
+    return 0;
+}

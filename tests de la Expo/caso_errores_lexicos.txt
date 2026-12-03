@@ -1,0 +1,3 @@
+int edad = 20;
+int total = edad @ 2;
+int resto = total # 3;
